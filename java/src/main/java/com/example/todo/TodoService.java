@@ -8,7 +8,7 @@ import java.io.IOException;
 
 public class TodoService {
 
-    private List items = new ArrayList();
+    private List<TodoItem> items = new ArrayList<>();
     private String serviceName = "TodoService";
     private final String VERSION = "1.0.0";
 
