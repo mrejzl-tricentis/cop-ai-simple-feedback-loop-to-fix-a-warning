@@ -5,6 +5,7 @@ import java.util.Iterator;
 import java.util.List;
 import java.io.FileInputStream;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 
 public class TodoService {
 
@@ -55,7 +56,7 @@ public class TodoService {
             FileInputStream fis = new FileInputStream(filename);
             byte[] data = new byte[1024];
             fis.read(data);
-            return new String(data, 0);
+            return new String(data, StandardCharsets.UTF_8);
         } catch (IOException e) {
         }
         return null;
