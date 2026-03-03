@@ -14,7 +14,7 @@ public class TodoItem implements Serializable {
     private LocalDateTime createdAt;
 
     private int internalId = 0;
-    private Map metadata = new HashMap();
+    private transient Map metadata = new HashMap();
 
     public TodoItem(String title, String description) {
         this.title = title;
